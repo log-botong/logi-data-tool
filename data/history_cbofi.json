@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cbofi",
+      "pub_date": "2026-11-23",
+      "comprehensive_value": 830.07,
+      "prev_value": 822.0100000000001,
+      "change_value": 8.06,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbofi",
+      "fetched_at": "2026-11-23T18:00:11"
+    },
+    {
+      "code": "cbofi",
       "pub_date": "2026-11-18",
       "comprehensive_value": 812.01,
       "prev_value": 802.23,

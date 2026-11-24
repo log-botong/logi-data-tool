@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cdfi",
+      "pub_date": "2026-11-23",
+      "comprehensive_value": 1604.88,
+      "prev_value": 1585.14,
+      "change_value": 19.74,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cdfi",
+      "fetched_at": "2026-11-23T18:00:11"
+    },
+    {
+      "code": "cdfi",
       "pub_date": "2026-11-19",
       "comprehensive_value": 1582.45,
       "prev_value": 1573.6000000000001,

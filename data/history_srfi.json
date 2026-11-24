@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "srfi",
+      "pub_date": "2026-11-23",
+      "comprehensive_value": 329.92,
+      "prev_value": 288.1397379912664,
+      "change_value": 14.5,
+      "change_is_pct": 1,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=srfi",
+      "fetched_at": "2026-11-23T18:00:11"
+    },
+    {
+      "code": "srfi",
       "pub_date": "2026-10-30",
       "comprehensive_value": 334.19,
       "prev_value": 141.0084388185654,

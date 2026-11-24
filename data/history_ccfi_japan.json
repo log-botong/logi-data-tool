@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_japan",
+      "pub_date": "2026-11-20",
+      "comprehensive_value": 1079.88,
+      "prev_value": 1051.18,
+      "change_value": 2.7,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-11-23T18:00:11"
+    },
+    {
+      "code": "ccfi_japan",
       "pub_date": "2026-11-13",
       "comprehensive_value": 1051.18,
       "prev_value": 1051.09,

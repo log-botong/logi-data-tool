@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "fdi",
+      "pub_date": "2026-11-23",
+      "comprehensive_value": 1904.54,
+      "prev_value": 1876.61,
+      "change_value": 27.93,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=fdi",
+      "fetched_at": "2026-11-23T18:00:11"
+    },
+    {
+      "code": "fdi",
       "pub_date": "2026-11-19",
       "comprehensive_value": 1861.38,
       "prev_value": 1838.63,
