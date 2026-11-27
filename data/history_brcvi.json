@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "brcvi",
+      "pub_date": "2026-11-26",
+      "comprehensive_value": 200.86,
+      "prev_value": 215.05353319057818,
+      "change_value": -6.6,
+      "change_is_pct": 1,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=brcvi",
+      "fetched_at": "2026-11-26T18:00:12"
+    },
+    {
+      "code": "brcvi",
       "pub_date": "2026-10-30",
       "comprehensive_value": 215.08,
       "prev_value": 184.14383561643837,

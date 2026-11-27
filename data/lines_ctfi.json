@@ -3,35 +3,35 @@
   "lines": [
     {
       "code": "ctfi",
-      "pub_date": "2026-11-23",
+      "pub_date": "2026-11-26",
       "line_name": "中东湾拉斯坦努拉—中国宁波(CT1) ME Gulf Ras Tannura to China Ningbo(CT1)",
       "unit": "点",
       "weight": "60%",
-      "prev_value": 16990.120000000003,
-      "curr_value": 16976.79,
-      "change_value": -13.33,
+      "prev_value": 17164.72,
+      "curr_value": 17144.25,
+      "change_value": -20.47,
       "change_is_pct": 0
     },
     {
       "code": "ctfi",
-      "pub_date": "2026-11-23",
+      "pub_date": "2026-11-26",
       "line_name": "西非马隆格/ 杰诺—中国宁波(CT2) West Africa Malongo and Djeno to China Ningbo(CT2)",
       "unit": "点",
       "weight": "40%",
-      "prev_value": 6179.0599999999995,
-      "curr_value": 6368.19,
-      "change_value": 189.13,
+      "prev_value": 6608.89,
+      "curr_value": 6628.6,
+      "change_value": 19.71,
       "change_is_pct": 0
     },
     {
       "code": "ctfi",
-      "pub_date": "2026-11-23",
+      "pub_date": "2026-11-26",
       "line_name": "美湾 STS—中国宁波(CT4) US Gulf STS to China Ningbo(CT4)",
       "unit": "万美元",
       "weight": "0%",
-      "prev_value": 3441.43,
-      "curr_value": 3534.0,
-      "change_value": 92.57,
+      "prev_value": 3603.21,
+      "curr_value": 3640.0,
+      "change_value": 36.79,
       "change_is_pct": 0
     }
   ]

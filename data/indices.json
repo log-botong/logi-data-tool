@@ -323,16 +323,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_sea",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 614.53,
-          "prev_value": 615.82,
-          "change_value": -0.2,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 617.24,
+          "prev_value": 614.53,
+          "change_value": 0.4,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -348,16 +348,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_weafrica",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 408.89,
-          "prev_value": 425.27,
-          "change_value": -3.9,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 369.75,
+          "prev_value": 408.89,
+          "change_value": -9.6,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -373,16 +373,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_samerica",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 993.3,
-          "prev_value": 1020.44,
-          "change_value": -2.7,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 992.62,
+          "prev_value": 993.3,
+          "change_value": -0.1,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -398,16 +398,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_safrica",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 990.22,
-          "prev_value": 964.02,
-          "change_value": 2.7,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 964.11,
+          "prev_value": 990.22,
+          "change_value": -2.6,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -423,16 +423,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_med",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 731.16,
-          "prev_value": 749.23,
-          "change_value": -2.4,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 685.15,
+          "prev_value": 731.16,
+          "change_value": -6.3,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -448,16 +448,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_japan",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 1002.65,
-          "prev_value": 1007.47,
-          "change_value": -0.5,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 1021.2,
+          "prev_value": 1002.65,
+          "change_value": 1.9,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -473,16 +473,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_europe",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 443.67,
-          "prev_value": 455.15,
-          "change_value": -2.5,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 441.91,
+          "prev_value": 443.67,
+          "change_value": -0.4,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -498,16 +498,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_pgrs",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 2515.58,
-          "prev_value": 2662.39,
-          "change_value": -5.5,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 2918.49,
+          "prev_value": 2515.58,
+          "change_value": 16.0,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -523,16 +523,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_anz",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 987.73,
-          "prev_value": 913.95,
-          "change_value": 8.1,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 979.12,
+          "prev_value": 987.73,
+          "change_value": -0.9,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -548,16 +548,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_eamerica",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 624.74,
-          "prev_value": 625.47,
-          "change_value": -0.1,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 632.92,
+          "prev_value": 624.74,
+          "change_value": 1.3,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -573,16 +573,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_wamerica",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 755.81,
-          "prev_value": 796.57,
-          "change_value": -5.1,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 823.58,
+          "prev_value": 755.81,
+          "change_value": 9.0,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -598,16 +598,16 @@
         "parent": "cicfi",
         "latest": {
           "code": "cicfi_korea",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 1048.95,
-          "prev_value": 968.82,
-          "change_value": 8.3,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 979.36,
+          "prev_value": 1048.95,
+          "change_value": -6.6,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       }
@@ -625,16 +625,16 @@
         "parent": null,
         "latest": {
           "code": "brcvi",
-          "pub_date": "2026-10-30",
-          "comprehensive_value": 215.08,
-          "prev_value": 184.14383561643837,
-          "change_value": 16.8,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 200.86,
+          "prev_value": 215.05353319057818,
+          "change_value": -6.6,
           "change_is_pct": 1,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=brcvi",
-          "fetched_at": "2026-10-30T10:12:42"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 5,
+        "history_count": 6,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=brcvi",
         "composite": true
       },
@@ -650,16 +650,16 @@
         "parent": null,
         "latest": {
           "code": "brsti",
-          "pub_date": "2026-10-30",
-          "comprehensive_value": 294.09,
-          "prev_value": 255.73043478260868,
-          "change_value": 15.0,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 276.44,
+          "prev_value": 294.0851063829787,
+          "change_value": -6.0,
           "change_is_pct": 1,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=brsti",
-          "fetched_at": "2026-10-30T10:12:42"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 5,
+        "history_count": 6,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=brsti",
         "composite": true
       },
@@ -675,16 +675,16 @@
         "parent": null,
         "latest": {
           "code": "srfi",
-          "pub_date": "2026-11-23",
-          "comprehensive_value": 329.92,
-          "prev_value": 288.1397379912664,
-          "change_value": 14.5,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 315.69,
+          "prev_value": 329.87460815047024,
+          "change_value": -4.3,
           "change_is_pct": 1,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=srfi",
-          "fetched_at": "2026-11-23T18:00:11"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 6,
+        "history_count": 7,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=srfi",
         "composite": true
       }
@@ -727,16 +727,16 @@
         "parent": null,
         "latest": {
           "code": "ctfi",
-          "pub_date": "2026-11-23",
-          "comprehensive_value": 12733.35,
-          "prev_value": 12665.69,
-          "change_value": 67.66,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 12937.99,
+          "prev_value": 12942.39,
+          "change_value": -4.4,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
-          "fetched_at": "2026-11-23T18:00:11"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 49,
+        "history_count": 50,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
         "composite": true
       }
@@ -754,16 +754,16 @@
         "parent": null,
         "latest": {
           "code": "cbcfi",
-          "pub_date": "2026-11-23",
-          "comprehensive_value": 995.04,
-          "prev_value": 984.48,
-          "change_value": 10.56,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 1026.68,
+          "prev_value": 1016.13,
+          "change_value": 10.55,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbcfi",
-          "fetched_at": "2026-11-23T18:00:11"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 56,
+        "history_count": 57,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbcfi",
         "composite": true
       },
@@ -829,16 +829,16 @@
         "parent": null,
         "latest": {
           "code": "cbofi",
-          "pub_date": "2026-11-23",
-          "comprehensive_value": 830.07,
-          "prev_value": 822.0100000000001,
-          "change_value": 8.06,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 842.42,
+          "prev_value": 830.0699999999999,
+          "change_value": 12.35,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbofi",
-          "fetched_at": "2026-11-23T18:00:11"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 46,
+        "history_count": 47,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbofi",
         "composite": true
       },
@@ -854,16 +854,16 @@
         "parent": null,
         "latest": {
           "code": "cdfi",
-          "pub_date": "2026-11-23",
-          "comprehensive_value": 1604.88,
-          "prev_value": 1585.14,
-          "change_value": 19.74,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 1640.09,
+          "prev_value": 1636.6899999999998,
+          "change_value": 3.4,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cdfi",
-          "fetched_at": "2026-11-23T18:00:11"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 55,
+        "history_count": 56,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cdfi",
         "composite": true
       },
@@ -879,16 +879,16 @@
         "parent": null,
         "latest": {
           "code": "fdi",
-          "pub_date": "2026-11-23",
-          "comprehensive_value": 1904.54,
-          "prev_value": 1876.61,
-          "change_value": 27.93,
+          "pub_date": "2026-11-26",
+          "comprehensive_value": 1997.79,
+          "prev_value": 1990.2,
+          "change_value": 7.59,
           "change_is_pct": 0,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=fdi",
-          "fetched_at": "2026-11-23T18:00:11"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 55,
+        "history_count": 56,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=fdi",
         "composite": true
       }
@@ -931,16 +931,16 @@
         "parent": null,
         "latest": {
           "code": "cicfi",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 740.15,
-          "prev_value": 754.63,
-          "change_value": -1.9,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 755.62,
+          "prev_value": 740.15,
+          "change_value": 2.1,
           "change_is_pct": 1,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
         "composite": true
       },
@@ -1031,21 +1031,21 @@
         "parent": null,
         "latest": {
           "code": "twfi",
-          "pub_date": "2026-11-18",
-          "comprehensive_value": 1388.49,
-          "prev_value": 1385.03,
-          "change_value": 0.2,
+          "pub_date": "2026-11-25",
+          "comprehensive_value": 1406.47,
+          "prev_value": 1388.49,
+          "change_value": 1.3,
           "change_is_pct": 1,
           "unit": "点",
           "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=twfi",
-          "fetched_at": "2026-11-19T18:00:03"
+          "fetched_at": "2026-11-26T18:00:12"
         },
-        "history_count": 18,
+        "history_count": 19,
         "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=twfi",
         "composite": true
       }
     ]
   },
-  "last_updated": "2026-11-23T18:00:11",
+  "last_updated": "2026-11-26T18:00:12",
   "source_home": "https://www.sse.net.cn/home"
 }
