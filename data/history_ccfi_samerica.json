@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_samerica",
+      "pub_date": "2026-11-27",
+      "comprehensive_value": 1256.59,
+      "prev_value": 1333.43,
+      "change_value": -5.8,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-01T10:11:36"
+    },
+    {
+      "code": "ccfi_samerica",
       "pub_date": "2026-11-20",
       "comprehensive_value": 1333.43,
       "prev_value": 1334.75,

@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "seafi",
+      "pub_date": "2026-11-27",
+      "comprehensive_value": 5827.64,
+      "prev_value": 5659.97,
+      "change_value": 167.67,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=seafi",
+      "fetched_at": "2026-12-01T10:11:36"
+    },
+    {
+      "code": "seafi",
       "pub_date": "2026-11-20",
       "comprehensive_value": 5659.97,
       "prev_value": 5665.01,

@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cctfi_coastal",
+      "pub_date": "2026-11-27",
+      "comprehensive_value": 1053.5,
+      "prev_value": 1045.28,
+      "change_value": 8.22,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cctfi_coastal",
+      "fetched_at": "2026-12-01T10:11:36"
+    },
+    {
+      "code": "cctfi_coastal",
       "pub_date": "2026-11-20",
       "comprehensive_value": 1045.28,
       "prev_value": 1045.05,

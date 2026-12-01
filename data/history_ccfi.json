@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi",
+      "pub_date": "2026-11-27",
+      "comprehensive_value": 1906.81,
+      "prev_value": 1923.21,
+      "change_value": -0.9,
+      "change_is_pct": 1,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-01T10:11:36"
+    },
+    {
+      "code": "ccfi",
       "pub_date": "2026-11-20",
       "comprehensive_value": 1923.21,
       "prev_value": 1919.27,
