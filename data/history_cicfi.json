@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi",
+      "pub_date": "2026-12-02",
+      "comprehensive_value": 778.14,
+      "prev_value": 755.62,
+      "change_value": 3.0,
+      "change_is_pct": 1,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-04T10:11:00"
+    },
+    {
+      "code": "cicfi",
       "pub_date": "2026-11-25",
       "comprehensive_value": 755.62,
       "prev_value": 740.15,
