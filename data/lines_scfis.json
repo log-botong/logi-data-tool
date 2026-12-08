@@ -3,24 +3,24 @@
   "lines": [
     {
       "code": "scfis",
-      "pub_date": "2026-11-30",
+      "pub_date": "2026-12-07",
       "line_name": "美西航线（基本港）USWC (Base port)",
       "unit": "点",
       "weight": "",
-      "prev_value": 4289.7320471596995,
-      "curr_value": 4002.32,
-      "change_value": -6.7,
+      "prev_value": 4000.294426919033,
+      "curr_value": 3804.28,
+      "change_value": -4.9,
       "change_is_pct": 1
     },
     {
       "code": "scfis",
-      "pub_date": "2026-11-30",
+      "pub_date": "2026-12-07",
       "line_name": "欧洲航线（基本港）Europe (Base port)",
       "unit": "点",
       "weight": "",
-      "prev_value": 2201.8793969849244,
-      "curr_value": 2190.87,
-      "change_value": -0.5,
+      "prev_value": 2189.96138996139,
+      "curr_value": 2268.8,
+      "change_value": 3.6,
       "change_is_pct": 1
     }
   ]

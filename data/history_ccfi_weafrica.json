@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_weafrica",
+      "pub_date": "2026-12-04",
+      "comprehensive_value": 1261.6,
+      "prev_value": 1268.78,
+      "change_value": -0.6,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-07T18:00:03"
+    },
+    {
+      "code": "ccfi_weafrica",
       "pub_date": "2026-11-27",
       "comprehensive_value": 1268.78,
       "prev_value": 1281.57,

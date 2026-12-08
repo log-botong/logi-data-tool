@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_pgrs",
+      "pub_date": "2026-12-04",
+      "comprehensive_value": 3773.14,
+      "prev_value": 3933.27,
+      "change_value": -4.1,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-07T18:00:03"
+    },
+    {
+      "code": "ccfi_pgrs",
       "pub_date": "2026-11-27",
       "comprehensive_value": 3933.27,
       "prev_value": 4063.16,
