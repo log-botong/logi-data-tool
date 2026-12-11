@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi_weafrica",
+      "pub_date": "2026-12-09",
+      "comprehensive_value": 326.22,
+      "prev_value": 367.45,
+      "change_value": -11.2,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-11T10:12:42"
+    },
+    {
+      "code": "cicfi_weafrica",
       "pub_date": "2026-12-02",
       "comprehensive_value": 367.45,
       "prev_value": 369.75,

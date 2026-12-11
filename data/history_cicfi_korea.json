@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi_korea",
+      "pub_date": "2026-12-09",
+      "comprehensive_value": 894.61,
+      "prev_value": 972.79,
+      "change_value": -8.0,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-11T10:12:42"
+    },
+    {
+      "code": "cicfi_korea",
       "pub_date": "2026-12-02",
       "comprehensive_value": 972.79,
       "prev_value": 979.36,

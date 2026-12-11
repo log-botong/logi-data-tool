@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "twfi",
+      "pub_date": "2026-12-09",
+      "comprehensive_value": 1395.94,
+      "prev_value": 1408.22,
+      "change_value": -0.9,
+      "change_is_pct": 1,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=twfi",
+      "fetched_at": "2026-12-11T10:12:42"
+    },
+    {
+      "code": "twfi",
       "pub_date": "2026-12-02",
       "comprehensive_value": 1408.22,
       "prev_value": 1406.47,

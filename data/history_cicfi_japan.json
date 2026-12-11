@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi_japan",
+      "pub_date": "2026-12-09",
+      "comprehensive_value": 1011.23,
+      "prev_value": 1026.62,
+      "change_value": -1.5,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-11T10:12:42"
+    },
+    {
+      "code": "cicfi_japan",
       "pub_date": "2026-12-02",
       "comprehensive_value": 1026.62,
       "prev_value": 1021.2,
