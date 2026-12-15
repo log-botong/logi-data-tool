@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ctfi",
+      "pub_date": "2026-12-15",
+      "comprehensive_value": 10827.04,
+      "prev_value": 11922.400000000001,
+      "change_value": -1095.36,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "ctfi",
       "pub_date": "2026-12-11",
       "comprehensive_value": 11944.27,
       "prev_value": 12117.35,

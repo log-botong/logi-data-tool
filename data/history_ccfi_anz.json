@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_anz",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 1605.61,
+      "prev_value": 1756.59,
+      "change_value": -8.6,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "ccfi_anz",
       "pub_date": "2026-12-04",
       "comprehensive_value": 1756.59,
       "prev_value": 1816.47,

@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_sea",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 1583.73,
+      "prev_value": 1588.05,
+      "change_value": -0.3,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "ccfi_sea",
       "pub_date": "2026-12-04",
       "comprehensive_value": 1588.05,
       "prev_value": 1544.75,

@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "ccfi_safrica",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 2510.85,
+      "prev_value": 2593.08,
+      "change_value": -3.2,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ccfi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "ccfi_safrica",
       "pub_date": "2026-12-04",
       "comprehensive_value": 2593.08,
       "prev_value": 2448.29,

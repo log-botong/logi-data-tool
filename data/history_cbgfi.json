@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cbgfi",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 1300.41,
+      "prev_value": 1213.96,
+      "change_value": 86.45,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbgfi",
+      "fetched_at": "2026-12-11T18:00:02"
+    },
+    {
+      "code": "cbgfi",
       "pub_date": "2026-12-04",
       "comprehensive_value": 1213.96,
       "prev_value": 1166.23,

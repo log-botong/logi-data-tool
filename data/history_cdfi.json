@@ -3,6 +3,28 @@
   "history": [
     {
       "code": "cdfi",
+      "pub_date": "2026-12-14",
+      "comprehensive_value": 1621.79,
+      "prev_value": 1627.26,
+      "change_value": -5.47,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cdfi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "cdfi",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 1627.26,
+      "prev_value": 1655.59,
+      "change_value": -28.33,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cdfi",
+      "fetched_at": "2026-12-11T18:00:02"
+    },
+    {
+      "code": "cdfi",
       "pub_date": "2026-12-10",
       "comprehensive_value": 1655.59,
       "prev_value": 1662.58,

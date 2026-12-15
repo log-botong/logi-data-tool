@@ -3,6 +3,28 @@
   "history": [
     {
       "code": "cbofi",
+      "pub_date": "2026-12-14",
+      "comprehensive_value": 984.18,
+      "prev_value": 961.7399999999999,
+      "change_value": 22.44,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbofi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "cbofi",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 961.74,
+      "prev_value": 918.29,
+      "change_value": 43.45,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cbofi",
+      "fetched_at": "2026-12-11T18:00:02"
+    },
+    {
+      "code": "cbofi",
       "pub_date": "2026-12-09",
       "comprehensive_value": 918.29,
       "prev_value": 898.48,

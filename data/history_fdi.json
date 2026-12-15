@@ -3,6 +3,28 @@
   "history": [
     {
       "code": "fdi",
+      "pub_date": "2026-12-14",
+      "comprehensive_value": 2025.19,
+      "prev_value": 2024.8200000000002,
+      "change_value": 0.37,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=fdi",
+      "fetched_at": "2026-12-15T10:18:21"
+    },
+    {
+      "code": "fdi",
+      "pub_date": "2026-12-11",
+      "comprehensive_value": 2024.82,
+      "prev_value": 2063.86,
+      "change_value": -39.04,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=fdi",
+      "fetched_at": "2026-12-11T18:00:02"
+    },
+    {
+      "code": "fdi",
       "pub_date": "2026-12-10",
       "comprehensive_value": 2063.86,
       "prev_value": 2080.38,
