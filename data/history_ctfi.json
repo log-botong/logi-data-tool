@@ -3,6 +3,28 @@
   "history": [
     {
       "code": "ctfi",
+      "pub_date": "2026-12-18",
+      "comprehensive_value": 9022.04,
+      "prev_value": 9330.1,
+      "change_value": -308.06,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
+      "fetched_at": "2026-12-18T10:16:36"
+    },
+    {
+      "code": "ctfi",
+      "pub_date": "2026-12-16",
+      "comprehensive_value": 9330.1,
+      "prev_value": 10065.11,
+      "change_value": -735.01,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=ctfi",
+      "fetched_at": "2026-12-16T18:00:02"
+    },
+    {
+      "code": "ctfi",
       "pub_date": "2026-12-15",
       "comprehensive_value": 10827.04,
       "prev_value": 11922.400000000001,

@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi_pgrs",
+      "pub_date": "2026-12-16",
+      "comprehensive_value": 3395.12,
+      "prev_value": 3713.56,
+      "change_value": -8.6,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-18T10:16:36"
+    },
+    {
+      "code": "cicfi_pgrs",
       "pub_date": "2026-12-09",
       "comprehensive_value": 3713.56,
       "prev_value": 3907.99,

@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi_europe",
+      "pub_date": "2026-12-16",
+      "comprehensive_value": 462.84,
+      "prev_value": 457.87,
+      "change_value": 1.1,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-18T10:16:36"
+    },
+    {
+      "code": "cicfi_europe",
       "pub_date": "2026-12-09",
       "comprehensive_value": 457.87,
       "prev_value": 461.63,

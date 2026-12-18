@@ -46,6 +46,9 @@ function quarterLabel(month) {
   return `${parts[0]}Q${q}`;
 }
 
+// 标准期次记录（YYYY-MM）才进入时序表/环比/走势图；-H1 等累计基数记录一律排除
+const isPeriod = (m) => /^\d{4}-\d{2}$/.test(m || "");
+
 // ============ 数据域标签页 ============
 async function loadDomains() {
   const d = await (await fetch("data/domains.json")).json();
@@ -331,7 +334,7 @@ function expressCard(comp) {
   el.className = "card express-card";
   const L = comp.latest;
   // 半年度（-H1）记录仅用于 H1 同比基数，不进入季度/月度序列展示
-  const qs = comp.series.filter((r) => !r.month.endsWith("-H1"));
+  const qs = comp.series.filter((r) => isPeriod(r.month));
   const momLabel = comp.quarterly ? "较上季" : "环比";
   const mom = (cur, prev) => (prev ? (cur - prev) / prev * 100 : null);
   const prev = qs.length > 1 ? qs[qs.length - 2] : null;
@@ -503,28 +506,49 @@ function expressDetail(comp) {
     });
   }
 
-  // 营业成本细分（中通等季度披露公司）：按季度分别列出 Q1 / Q2
-  if (comp.cost_breakdown_by_month && Object.keys(comp.cost_breakdown_by_month).length) {
+  // 营业成本细分：单季 + 年初至今累计共用一个期次下拉，避免多张表全铺开
+  const costQuarters = Object.keys(comp.cost_breakdown_by_month || {}).sort();
+  const costCumKeys = Object.keys(comp.cost_cumulative || {}).sort();
+  if (costQuarters.length || costCumKeys.length) {
     // 单票成本绝对变化（元）→ 文案：降X分 / 升X分 / 持平 / —
     const unitDeltaText = (d) =>
       d == null ? "—"
         : d < 0 ? `降${Math.round(-d * 100)}分`
         : d > 0 ? `升${Math.round(d * 100)}分`
         : "持平";
-    // 按时间升序排列各季度（便于从上到下 Q1 → Q2 → …）
-    const months = Object.keys(comp.cost_breakdown_by_month).sort();
+    const opts = [
+      ...costQuarters.slice().reverse().map((m) => ({
+        value: `q:${m}`, label: comp.quarterly ? quarterLabel(m) : m,
+      })),
+      ...costCumKeys.map((k) => ({
+        value: `c:${k}`, label: `${(comp.cost_cumulative[k] || {}).label || k} 累计`,
+      })),
+    ];
     const h4c = document.createElement("h4");
     h4c.textContent = "营业成本细分（单票成本 = 成本 ÷ 业务量）";
     wrap.appendChild(h4c);
-    months.forEach((m) => {
-      const items = comp.cost_breakdown_by_month[m];
-      const sub = document.createElement("div");
-      sub.className = "cost-subtitle";
-      sub.textContent = comp.quarterly ? `${quarterLabel(m)}（${m}）` : m;
-      wrap.appendChild(sub);
+    const head = document.createElement("div");
+    head.className = "truck-detail-head cost-detail-head";
+    head.innerHTML = `<label>期次</label>
+      <select class="truck-sel cost-sel" id="costPeriodSel">
+        ${opts.map((o) => `<option value="${o.value}">${o.label}</option>`).join("")}
+      </select>
+      <span class="truck-note">共 ${opts.length} 期，切换查看各季与累计</span>`;
+    wrap.appendChild(head);
+    const body = document.createElement("div");
+    body.className = "cost-body";
+    wrap.appendChild(body);
+    const sel = head.querySelector("#costPeriodSel");
+    const renderCost = () => {
+      const isCum = sel.value.startsWith("c:");
+      const key = sel.value.slice(2);
+      const cd = isCum ? (comp.cost_cumulative || {})[key] || {} : null;
+      const items = isCum ? cd.items || [] : (comp.cost_breakdown_by_month || {})[key] || [];
+      const showDelta = !isCum;
       const ct = document.createElement("table");
       ct.className = "tbl exp-tbl cost-tbl";
-      ct.innerHTML = `<thead><tr><th>成本项目</th><th>金额(亿)</th><th>占营收比</th><th>同比</th><th>单票成本(元)</th><th>单票成本变化</th></tr></thead>`;
+      ct.innerHTML = `<thead><tr><th>成本项目</th><th>金额(亿)</th><th>占营收比</th><th>同比</th><th>单票成本(元)</th>`
+        + (showDelta ? `<th>单票成本变化</th>` : "") + `</tr></thead>`;
       const ctb = document.createElement("tbody");
       items.forEach((item) => {
         const tr = document.createElement("tr");
@@ -532,50 +556,33 @@ function expressDetail(comp) {
         tr.innerHTML =
           `<td>${item.name}</td>` +
           `<td class="tabular-nums">${fmt(item.amount)}</td>` +
-          `<td class="tabular-nums">${item.pct_revenue != null ? item.pct_revenue + "%" : "—"}</td>` +
+          `<td class="tabular-nums">${item.pct_revenue != null ? Number(item.pct_revenue).toFixed(1) + "%" : "—"}</td>` +
           `<td class="${chgClass(item.yoy)}">${pct(item.yoy)}</td>` +
           `<td class="tabular-nums">${fmt(item.unit_cost)}</td>` +
-          `<td class="${chgClass(item.unit_delta)}">${unitDeltaText(item.unit_delta)}</td>`;
+          (showDelta ? `<td class="${chgClass(item.unit_delta)}">${unitDeltaText(item.unit_delta)}</td>` : "");
         ctb.appendChild(tr);
       });
       ct.appendChild(ctb);
-      wrap.appendChild(ct);
-    });
-  }
-
-  // 「年初至今累计」营业成本（中通季度财报同时披露单季与年初至今两组口径）
-  if (comp.cost_cumulative && Object.keys(comp.cost_cumulative).length) {
-    Object.keys(comp.cost_cumulative).sort().forEach((k) => {
-      const cd = comp.cost_cumulative[k];
-      const h4cc = document.createElement("h4");
-      h4cc.textContent = `营业成本累计｜${cd.label}（单票成本 = 累计成本 ÷ 累计业务量）`;
-      wrap.appendChild(h4cc);
-      const cct = document.createElement("table");
-      cct.className = "tbl exp-tbl cost-tbl";
-      cct.innerHTML = `<thead><tr><th>成本项目</th><th>金额(亿)</th><th>占营收比</th><th>同比</th><th>单票成本(元)</th></tr></thead>`;
-      const cctb = document.createElement("tbody");
-      cd.items.forEach((item) => {
-        const tr = document.createElement("tr");
-        if (item.total) tr.classList.add("cost-total");
-        tr.innerHTML =
-          `<td>${item.name}</td>` +
-          `<td class="tabular-nums">${fmt(item.amount)}</td>` +
-          `<td class="tabular-nums">${item.pct_revenue != null ? item.pct_revenue + "%" : "—"}</td>` +
-          `<td class="${chgClass(item.yoy)}">${pct(item.yoy)}</td>` +
-          `<td class="tabular-nums">${fmt(item.unit_cost)}</td>`;
-        cctb.appendChild(tr);
-      });
-      cct.appendChild(cctb);
-      wrap.appendChild(cct);
-      const ccNote = document.createElement("div");
-      ccNote.className = "fin-note";
-      ccNote.textContent = `累计业务量 ${fmt(cd.volume)} 亿件（Q1+Q2+Q3 加总），单票成本据此推算。来源：${cd.source}。`;
-      wrap.appendChild(ccNote);
-    });
+      const scroll = document.createElement("div");
+      scroll.className = "tbl-scroll";
+      scroll.appendChild(ct);
+      body.innerHTML = "";
+      body.appendChild(scroll);
+      const note = document.createElement("div");
+      note.className = "fin-note";
+      if (isCum) {
+        note.textContent = `累计业务量 ${fmt(cd.volume)} 亿件（Q1+Q2+Q3 加总），单票成本据此推算。来源：${cd.source}。`;
+      } else {
+        note.textContent = `${comp.quarterly ? quarterLabel(key) : key} 单季口径；占营收比与金额取财报披露值，单票成本 = 分项金额 ÷ 当季业务量。`;
+      }
+      body.appendChild(note);
+    };
+    sel.addEventListener("change", renderCost);
+    renderCost();
   }
 
   // 全指标时序表（含同比、环比）：过滤掉 -H1 半年度基数记录
-  const qs = comp.series.filter((r) => !r.month.endsWith("-H1"));
+  const qs = comp.series.filter((r) => isPeriod(r.month));
   const h4 = document.createElement("h4");
   h4.textContent = `${comp.quarterly ? "季度时序" : "月度时序"}（共 ${qs.length} 期，新→旧）`;
   wrap.appendChild(h4);
@@ -731,34 +738,51 @@ function expressDetail(comp) {
     });
   }
 
-  // 半年度合计（H1）：季度披露企业按当年 Q1+Q2 求和，体现数据本身粒度（非缺数据）
-  // 仅当有 ≥2 个季度（Q1+Q2 都存在）时才展示；只有单期（如中通仅 Q1）则跳过
+  // 年初至今合计：季度披露企业按当年已有季度 Q1…Qn 求和，随期次自动从
+  // 半年度 → 前三季度 → 全年演进；同比基数取官方披露的上年同期累计值。
+  // 仅当有 ≥2 个季度才展示（单期无"合计"意义）。
   if (comp.quarterly) {
-    const h1Series = comp.series.filter((r) => parseInt(r.month.slice(5, 7), 10) <= 6);
-    if (h1Series.length >= 2) {
-      const h1Vol = h1Series.reduce((a, r) => a + (r.volume || 0), 0);
-      const h1Rev = h1Series.reduce((a, r) => a + (r.revenue || 0), 0);
-      const h1Profit = h1Series.reduce((a, r) => a + (r.profit || 0), 0);
-      // 上一年 H1 基数（形如 2025-H1 的半年度记录），用于计算 H1 同比
-      const h1Prev = comp.series.find((r) => r.month === `${parseInt(h1Series[0].month.slice(0, 4), 10) - 1}-H1`);
-      const h1yoy = (cur, prev) => (prev != null && prev !== 0 ? (cur - prev) / prev * 100 : null);
-      const h1yoyCell = (cur, prev) => {
-        const y = h1yoy(cur, prev);
+    const allQ = comp.series.filter((r) => isPeriod(r.month));
+    const year = allQ.length ? allQ[allQ.length - 1].month.slice(0, 4) : null;
+    const cumSeries = year ? allQ.filter((r) => r.month.startsWith(year + "-")) : [];
+    const n = cumSeries.length;
+    if (n >= 2) {
+      const cumLabel = ["", "一季度", "半年度", "前三季度", "全年"][n] || `前${n}季度`;
+      const parts = ["", "Q1", "Q1+Q2", "Q1+Q2+Q3", "Q1–Q4"][n]
+        || cumSeries.map((r, i) => `Q${i + 1}`).join("+");
+      const cut = cumSeries[n - 1].month;
+      const cumVol = cumSeries.reduce((a, r) => a + (r.volume || 0), 0);
+      const cumRev = cumSeries.reduce((a, r) => a + (r.revenue || 0), 0);
+      const cumProfit = cumSeries.reduce((a, r) => a + (r.profit || 0), 0);
+      // 上年同期累计：优先用官方披露基数；没有则按各季同比反推（注明推算）
+      const base = (comp.cumulative_base || {})[cut] || null;
+      const derived = !base;
+      const prevVal = (k) => {
+        if (base) return base[k] != null ? base[k] : null;
+        let sum = 0, hit = false;
+        cumSeries.forEach((r) => {
+          const y = r[k + "_yoy"];
+          if (r[k] != null && y != null) { sum += r[k] / (1 + y / 100); hit = true; }
+        });
+        return hit ? sum : null;
+      };
+      const yoyCell = (cur, prev) => {
+        const y = (prev != null && prev !== 0) ? (cur / prev - 1) * 100 : null;
         return `<td class="${chgClass(y)}">${pct(y)}</td>`;
       };
-      const h1h = document.createElement("h4");
-      h1h.textContent = "半年度合计（H1，当年 Q1+Q2 求和）";
-      wrap.appendChild(h1h);
+      const cumH = document.createElement("h4");
+      cumH.textContent = `${cumLabel}合计（${year} 年 ${parts} 求和）`;
+      wrap.appendChild(cumH);
       const t1 = document.createElement("table");
       t1.className = "tbl exp-tbl";
-      t1.innerHTML = `<thead><tr><th>指标</th><th>H1 合计</th><th>同比</th><th>口径</th></tr></thead>`;
+      t1.innerHTML = `<thead><tr><th>指标</th><th>${cumLabel}合计</th><th>同比</th><th>口径</th></tr></thead>`;
       const tb1 = document.createElement("tbody");
-      tb1.innerHTML = `<tr><td>业务量</td><td>${fmt(h1Vol)} 亿件</td>${h1yoyCell(h1Vol, h1Prev && h1Prev.volume)}<td>Q1+Q2 合计</td></tr>`
-        + (h1Rev
-            ? `<tr><td>业务收入</td><td>${fmt(h1Rev)} 亿</td>${h1yoyCell(h1Rev, h1Prev && h1Prev.revenue)}<td>Q1+Q2 合计</td></tr>`
+      tb1.innerHTML = `<tr><td>业务量</td><td>${fmt(cumVol)} 亿件</td>${yoyCell(cumVol, prevVal("volume"))}<td>${parts} 合计</td></tr>`
+        + (cumRev
+            ? `<tr><td>业务收入</td><td>${fmt(cumRev)} 亿</td>${yoyCell(cumRev, prevVal("revenue"))}<td>${parts} 合计</td></tr>`
             : `<tr><td>业务收入</td><td class="flat">季度未披露</td><td>—</td><td>${comp.h1_financials ? "见上方半年度损益（财报口径，美元）" : "公告仅公布包裹量"}</td></tr>`)
-        + (h1Profit
-            ? `<tr><td>净利润</td><td>${fmt(h1Profit)} 亿</td>${h1yoyCell(h1Profit, h1Prev && h1Prev.profit)}<td>Q1+Q2 合计</td></tr>`
+        + (cumProfit
+            ? `<tr><td>净利润</td><td>${fmt(cumProfit)} 亿</td>${yoyCell(cumProfit, prevVal("profit"))}<td>${parts} 合计</td></tr>`
             : (comp.h1_financials
                 ? `<tr><td>净利润</td><td class="flat">季度未披露</td><td>—</td><td>见上方半年度损益（期间利润）</td></tr>`
                 : ""));
@@ -767,17 +791,23 @@ function expressDetail(comp) {
       sc3.className = "tbl-scroll";
       sc3.appendChild(t1);
       wrap.appendChild(sc3);
+      const baseNote = document.createElement("div");
+      baseNote.className = "fin-note";
+      baseNote.textContent = base
+        ? `同比基数（${base.label}）：${base.source}。合计为当季披露值相加，与公告单列的累计口径可能有舍入差异。`
+        : "同比基数由各季同比反推，为估算值；官方累计口径披露后应替换。";
+      wrap.appendChild(baseNote);
 
-      // 地区包裹量 H1 合计（原文百万件口径，按地区求和后÷100换算为亿件展示）
+      // 地区包裹量累计（原文百万件口径，按地区求和后÷100换算为亿件展示）
       const regSum = {};
-      h1Series.forEach((r) => (r.segments || []).forEach((sg) => {
+      cumSeries.forEach((r) => (r.segments || []).forEach((sg) => {
         regSum[sg.region] = (regSum[sg.region] || 0) + (sg.volume || 0);
       }));
       const regions = Object.keys(regSum);
       if (regions.length) {
-        const h1b = document.createElement("h4");
-        h1b.textContent = "半年度地区包裹量（亿件，Q1+Q2 合计，百万件÷100）";
-        wrap.appendChild(h1b);
+        const regH = document.createElement("h4");
+        regH.textContent = `${cumLabel}地区包裹量（亿件，${parts} 合计，百万件÷100）`;
+        wrap.appendChild(regH);
         const t2 = document.createElement("table");
         t2.className = "tbl exp-tbl seg-tbl";
         t2.innerHTML = `<thead><tr><th>地区</th><th>包裹量(亿件)</th></tr></thead>`;
@@ -1198,7 +1228,7 @@ function drawSpbMetric(s, m) {
 
 function drawMetric(comp, m) {
   // 半年度（-H1）基数不进入走势图
-  const qs = comp.series.filter((r) => !r.month.endsWith("-H1"));
+  const qs = comp.series.filter((r) => isPeriod(r.month));
   const vals = qs.map((s) => s[m.key]);
   // 该指标全为空（如极兔未披露营收/单票）：给出占位说明而非破图
   if (vals.every((v) => v == null)) {

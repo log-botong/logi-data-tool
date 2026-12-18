@@ -3,6 +3,17 @@
   "history": [
     {
       "code": "cicfi_eamerica",
+      "pub_date": "2026-12-16",
+      "comprehensive_value": 635.24,
+      "prev_value": 632.85,
+      "change_value": 0.4,
+      "change_is_pct": 0,
+      "unit": "点",
+      "source_url": "https://www.sse.net.cn/index/singleIndex?indexType=cicfi",
+      "fetched_at": "2026-12-18T10:16:36"
+    },
+    {
+      "code": "cicfi_eamerica",
       "pub_date": "2026-12-09",
       "comprehensive_value": 632.85,
       "prev_value": 621.6,

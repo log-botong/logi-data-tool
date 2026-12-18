@@ -5,18 +5,18 @@
       "color": "#d92662",
       "quarterly": false,
       "freq_label": "月度披露",
-      "latest_month": "2026-09",
+      "latest_month": "2026-10",
       "latest": {
         "company": "顺丰",
-        "month": "2026-09",
-        "revenue": 208.35,
-        "revenue_yoy": -0.09,
-        "volume": 13.95,
-        "volume_yoy": -7.25,
-        "price": 14.94,
-        "price_yoy": 7.71,
-        "source": "2026年9月业绩快报（公司公告，2026-10-19发布）",
-        "updated_at": "2026-10-20T12:26:25",
+        "month": "2026-10",
+        "revenue": 194.08,
+        "revenue_yoy": -3.4,
+        "volume": 13.76,
+        "volume_yoy": -9.71,
+        "price": 14.1,
+        "price_yoy": 6.98,
+        "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+        "updated_at": "2026-12-16T16:00:00",
         "profit": null,
         "profit_yoy": null,
         "segments": []
@@ -156,6 +156,21 @@
           "profit": null,
           "profit_yoy": null,
           "segments": []
+        },
+        {
+          "company": "顺丰",
+          "month": "2026-10",
+          "revenue": 194.08,
+          "revenue_yoy": -3.4,
+          "volume": 13.76,
+          "volume_yoy": -9.71,
+          "price": 14.1,
+          "price_yoy": 6.98,
+          "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+          "updated_at": "2026-12-16T16:00:00",
+          "profit": null,
+          "profit_yoy": null,
+          "segments": []
         }
       ],
       "intl_monthly": {
@@ -194,6 +209,10 @@
         "2026-09": {
           "rev": 78.84,
           "yoy": 28.13
+        },
+        "2026-10": {
+          "rev": 80.24,
+          "yoy": 26.1
         }
       },
       "intl_source": "顺丰控股月度经营快报（速运物流业务 + 供应链及国际业务两条业务线）"
@@ -203,18 +222,18 @@
       "color": "#6f42c1",
       "quarterly": false,
       "freq_label": "月度披露",
-      "latest_month": "2026-09",
+      "latest_month": "2026-10",
       "latest": {
         "company": "圆通",
-        "month": "2026-09",
-        "revenue": 61.38,
-        "revenue_yoy": 5.86,
-        "volume": 29.51,
-        "volume_yoy": 12.33,
-        "price": 2.08,
-        "price_yoy": -5.76,
-        "source": "2026年9月业绩快报（公司公告，2026-10-19发布）",
-        "updated_at": "2026-10-20T12:26:25",
+        "month": "2026-10",
+        "revenue": 65.12,
+        "revenue_yoy": 4.76,
+        "volume": 30.62,
+        "volume_yoy": 9.77,
+        "price": 2.13,
+        "price_yoy": -4.56,
+        "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+        "updated_at": "2026-12-16T16:00:00",
         "profit": null,
         "profit_yoy": null,
         "segments": []
@@ -354,6 +373,21 @@
           "profit": null,
           "profit_yoy": null,
           "segments": []
+        },
+        {
+          "company": "圆通",
+          "month": "2026-10",
+          "revenue": 65.12,
+          "revenue_yoy": 4.76,
+          "volume": 30.62,
+          "volume_yoy": 9.77,
+          "price": 2.13,
+          "price_yoy": -4.56,
+          "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+          "updated_at": "2026-12-16T16:00:00",
+          "profit": null,
+          "profit_yoy": null,
+          "segments": []
         }
       ]
     },
@@ -362,18 +396,18 @@
       "color": "#f0922f",
       "quarterly": false,
       "freq_label": "月度披露",
-      "latest_month": "2026-09",
+      "latest_month": "2026-10",
       "latest": {
         "company": "申通",
-        "month": "2026-09",
-        "revenue": 54.69,
-        "revenue_yoy": 18.05,
-        "volume": 25.24,
-        "volume_yoy": 15.43,
-        "price": 2.17,
-        "price_yoy": 2.36,
-        "source": "2026年9月业绩快报（公司公告，2026-10-19发布）",
-        "updated_at": "2026-10-20T12:26:25",
+        "month": "2026-10",
+        "revenue": 56.96,
+        "revenue_yoy": 15.05,
+        "volume": 25.38,
+        "volume_yoy": 11.67,
+        "price": 2.24,
+        "price_yoy": 2.75,
+        "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+        "updated_at": "2026-12-16T16:00:00",
         "profit": null,
         "profit_yoy": null,
         "segments": []
@@ -513,6 +547,21 @@
           "profit": null,
           "profit_yoy": null,
           "segments": []
+        },
+        {
+          "company": "申通",
+          "month": "2026-10",
+          "revenue": 56.96,
+          "revenue_yoy": 15.05,
+          "volume": 25.38,
+          "volume_yoy": 11.67,
+          "price": 2.24,
+          "price_yoy": 2.75,
+          "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+          "updated_at": "2026-12-16T16:00:00",
+          "profit": null,
+          "profit_yoy": null,
+          "segments": []
         }
       ],
       "note": "自 2025 年 11 月起，浙江丹鸟物流科技有限公司（收购 100% 股权，2025-11-04 完成工商变更登记）及其控股子公司纳入合并报表范围；此后各期业务收入、业务量均含丹鸟口径，与并入前各期不完全可比。"
@@ -522,18 +571,18 @@
       "color": "#2f7ed8",
       "quarterly": false,
       "freq_label": "月度披露",
-      "latest_month": "2026-09",
+      "latest_month": "2026-10",
       "latest": {
         "company": "韵达",
-        "month": "2026-09",
-        "revenue": 45.87,
-        "revenue_yoy": 7.88,
-        "volume": 21.39,
-        "volume_yoy": 1.37,
-        "price": 2.14,
-        "price_yoy": 5.94,
-        "source": "2026年9月业绩快报（公司公告，2026-10-19发布）",
-        "updated_at": "2026-10-20T12:26:25",
+        "month": "2026-10",
+        "revenue": 47.41,
+        "revenue_yoy": 5.47,
+        "volume": 21.43,
+        "volume_yoy": 0.37,
+        "price": 2.21,
+        "price_yoy": 4.74,
+        "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+        "updated_at": "2026-12-16T16:00:00",
         "profit": null,
         "profit_yoy": null,
         "segments": []
@@ -670,6 +719,21 @@
           "price_yoy": 5.94,
           "source": "2026年9月业绩快报（公司公告，2026-10-19发布）",
           "updated_at": "2026-10-20T12:26:25",
+          "profit": null,
+          "profit_yoy": null,
+          "segments": []
+        },
+        {
+          "company": "韵达",
+          "month": "2026-10",
+          "revenue": 47.41,
+          "revenue_yoy": 5.47,
+          "volume": 21.43,
+          "volume_yoy": 0.37,
+          "price": 2.21,
+          "price_yoy": 4.74,
+          "source": "2026年10月业绩快报（公司公告，2026-11-19发布）",
+          "updated_at": "2026-12-16T16:00:00",
           "profit": null,
           "profit_yoy": null,
           "segments": []
@@ -985,6 +1049,13 @@
             }
           ]
         }
+      },
+      "cumulative_base": {
+        "2026-09": {
+          "label": "2025年1-9月",
+          "volume": 216.679,
+          "source": "极兔2026Q3运营公告所披露上年同期累计包裹量 21667.9 百万件 ÷100"
+        }
       }
     },
     {
@@ -1261,6 +1332,22 @@
             }
           ]
         }
+      },
+      "cumulative_base": {
+        "2026-06": {
+          "label": "2025H1",
+          "revenue": 227.23,
+          "volume": 183.9,
+          "profit": 39.32,
+          "source": "中通2025年中期业绩公告（收入227.23亿、净利润39.32亿、业务量183.9亿件）"
+        },
+        "2026-09": {
+          "label": "2025年1-9月",
+          "revenue": 345.877,
+          "volume": 279.63,
+          "profit": 64.707,
+          "source": "2025中报 + 2025Q3财报相加：收入227.23+118.647亿、净利润39.32+25.387亿、业务量183.9+95.73亿件"
+        }
       }
     }
   ],
@@ -1274,8 +1361,9 @@
     "2026-06",
     "2026-07",
     "2026-08",
-    "2026-09"
+    "2026-09",
+    "2026-10"
   ],
-  "latest_month": "2026-09",
+  "latest_month": "2026-10",
   "source_note": "用户整理（来源：各快递公司月度/季度经营公告 / 国家邮政局公开披露；极兔、中通为季度披露，净利润取 net income；极兔半年度财报为美元口径、净利润取「期间利润」）"
 }

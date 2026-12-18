@@ -183,6 +183,10 @@ body {
 .cost-tbl { min-width: 400px; }
 .cost-tbl .cost-total { font-weight: 700; background: #f0f7f6; }
 .cost-tbl .cost-total td { border-top: 2px solid var(--line); }
+/* 营业成本细分：期次下拉与卡车榜月份选择器同款，切换渲染单季/累计表 */
+.cost-detail-head { margin: 4px 0 10px; }
+.cost-sel { font-weight: 600; }
+.cost-body { margin-bottom: 12px; }
 .tbl-scroll { overflow-x: auto; }
 /* 极兔半年度财报（美元口径）：卡片摘要行 + 损益/单票结构表 */
 .exp-fin { margin-top: 6px; font-size: 11px; color: #166534; background: #f0fdf4;
